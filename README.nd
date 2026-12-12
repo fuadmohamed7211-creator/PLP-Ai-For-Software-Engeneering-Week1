@@ -1,8 +1,7 @@
-# AI Use-Case Brief: Early Literacy & At-Risk Learner Support
+# AI Use-Case Brief
 
-- **Specific Community Problem:** Primary school learners in underserved communities (such as Dadaab and Garissa) face early-literacy and learning gaps, and teachers with large classes need earlier visibility into students falling behind before end-of-term exams.
-- **AI Prediction:** Predict a learner's risk level ("At-Risk" vs. "On-Track") of falling below literacy or core assessment benchmarks so teachers can prioritize timely support.
-- **Required Data / Data Sources:** Anonymized attendance records, study/practice time logs, formative quiz and reading-fluency scores, and baseline assessment results collected with school permission.
-- **Learning Paradigm:** Supervised classification trained on historical student learning indicators paired with teacher-verified risk outcomes, operating in a human-in-the-loop workflow where teachers make final support decisions.
-- **Potential Risk:** Historical data bias, mislabeling students, or over-reliance on automated flags could lead to unfair expectations or stigma if not reviewed by educators alongside context.
--
+- Specific community problem: Primary school learners in underserved areas such as Dadaab and Garissa face early-literacy gaps, making it hard for teachers to spot struggling students early.
+- AI prediction: Predict whether a learner is currently "At-Risk" or "On-Track" for meeting literacy benchmarks so teachers can prioritize support.
+- Required data sources: Anonymized attendance records, study/practice time logs, formative quiz and reading-fluency scores, and baseline assessment results gathered with permission.
+- Chosen learning paradigm: Supervised classification trained on historical student learning indicators and teacher-labeled outcomes, paired with human-in-the-loop teacher review.
+- Potential risk: Biased or incomplete data, mislabeling students, or over-reliance on automated flags could lead to unfair expectations if teachers do not apply human judgment.
