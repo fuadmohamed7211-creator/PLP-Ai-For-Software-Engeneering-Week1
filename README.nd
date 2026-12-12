@@ -1,8 +1,8 @@
-# Week 1: AI Use-Case Brief — Early Reading Comprehension & Expression Support
+# AI Use-Case Brief: Early Literacy & At-Risk Learner Support
 
-* **The problem:** Many learners in Garissa and Dadaab struggle with reading comprehension and expressing ideas in their own words from early primary grades through upper primary, affecting school/learning-center learners, teachers, and families.
-* **The prediction:** The AI would flag learners who are at higher risk of falling behind in reading comprehension or expression (`Needs Support` vs. `On Track`) and help surface targeted, level-appropriate reading and expression practice prompts for teachers to review.
-* **The data:** Short weekly reading comprehension check-in scores, vocabulary/expression responses, grade level, and past learner progress records collected from participating schools or learning centers (with learner privacy protected).
-* **The paradigm:** Supervised learning (classification) because we train on historical learner records with known outcomes (`Needs Support` or `On Track`) to predict a category for new learners.
-* **The risks:** Biased or incomplete data—such as over-relying on test scores from learners with better device access or home language familiarity—could misclassify students unfairly, so the tool must assist teachers rather than label children permanently.
-*
+- **Specific Community Problem:** Primary school learners in underserved communities (such as Dadaab and Garissa) face early-literacy and learning gaps, and teachers with large classes need earlier visibility into students falling behind before end-of-term exams.
+- **AI Prediction:** Predict a learner's risk level ("At-Risk" vs. "On-Track") of falling below literacy or core assessment benchmarks so teachers can prioritize timely support.
+- **Required Data / Data Sources:** Anonymized attendance records, study/practice time logs, formative quiz and reading-fluency scores, and baseline assessment results collected with school permission.
+- **Learning Paradigm:** Supervised classification trained on historical student learning indicators paired with teacher-verified risk outcomes, operating in a human-in-the-loop workflow where teachers make final support decisions.
+- **Potential Risk:** Historical data bias, mislabeling students, or over-reliance on automated flags could lead to unfair expectations or stigma if not reviewed by educators alongside context.
+-
