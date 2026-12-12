@@ -1,0 +1,8 @@
+# Week 1: AI Use-Case Brief — Early Reading Comprehension & Expression Support
+
+* **The problem:** Many learners in Garissa and Dadaab struggle with reading comprehension and expressing ideas in their own words from early primary grades through upper primary, affecting school/learning-center learners, teachers, and families.
+* **The prediction:** The AI would flag learners who are at higher risk of falling behind in reading comprehension or expression (`Needs Support` vs. `On Track`) and help surface targeted, level-appropriate reading and expression practice prompts for teachers to review.
+* **The data:** Short weekly reading comprehension check-in scores, vocabulary/expression responses, grade level, and past learner progress records collected from participating schools or learning centers (with learner privacy protected).
+* **The paradigm:** Supervised learning (classification) because we train on historical learner records with known outcomes (`Needs Support` or `On Track`) to predict a category for new learners.
+* **The risks:** Biased or incomplete data—such as over-relying on test scores from learners with better device access or home language familiarity—could misclassify students unfairly, so the tool must assist teachers rather than label children permanently.
+*
